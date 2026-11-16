@@ -8,7 +8,7 @@ sources:
   - url: https://docs.github.com/en/rest/releases/releases
     title: "GitHub REST: Releases"
 tags: [weekly, oss, candidates]
-updated: 2026-11-12
+updated: 2026-11-16
 ---
 
 # 週次の OSS 候補
@@ -23,6 +23,8 @@ updated: 2026-11-12
 
 | 見た日 | 名前 | URL | 補足 |
 |---|---|---|---|
+| 2026-11-16 | LeoYeAI/agent-master-skills | https://github.com/LeoYeAI/agent-master-skills | stars 2194, MIT |
+| 2026-11-16 | Railly/tinte | https://github.com/Railly/tinte | stars 631, MIT |
 | 2026-11-11 | al1abb/invoify | https://github.com/al1abb/invoify | stars 6392, MIT |
 | 2026-11-11 | alchaincyf/huashu-design | https://github.com/alchaincyf/huashu-design | stars 29246, MIT |
 | 2026-11-11 | AnxForever/stylekit | https://github.com/AnxForever/stylekit | stars 808, MIT |
@@ -39,7 +41,6 @@ updated: 2026-11-12
 | 2026-11-11 | gradio-app/gradio | https://github.com/gradio-app/gradio | stars 44025, Apache-2.0 |
 | 2026-11-11 | ionic-team/ionic-framework | https://github.com/ionic-team/ionic-framework | stars 52752, MIT |
 | 2026-11-11 | ixartz/SaaS-Boilerplate | https://github.com/ixartz/SaaS-Boilerplate | stars 7485, MIT |
-| 2026-11-11 | JimLiu/baoyu-design | https://github.com/JimLiu/baoyu-design | stars 6367, NOASSERTION |
 | 2026-11-11 | jnsahaj/tweakcn | https://github.com/jnsahaj/tweakcn | stars 10539, Apache-2.0 |
 | 2026-11-11 | kaankiziltug/logo-design-skill | https://github.com/kaankiziltug/logo-design-skill | stars 6618, MIT |
 | 2026-11-11 | Kiranism/next-shadcn-dashboard-starter | https://github.com/Kiranism/next-shadcn-dashboard-starter | stars 7256, MIT |
