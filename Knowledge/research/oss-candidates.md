@@ -8,7 +8,7 @@ sources:
   - url: https://docs.github.com/en/rest/releases/releases
     title: "GitHub REST: Releases"
 tags: [weekly, oss, candidates]
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 
 # 週次の OSS 候補
@@ -23,6 +23,7 @@ updated: 2026-11-23
 
 | 見た日 | 名前 | URL | 補足 |
 |---|---|---|---|
+| 2026-11-30 | edisonmbli/refactoring-ui-skill | https://github.com/edisonmbli/refactoring-ui-skill | stars 589, MIT |
 | 2026-11-23 | arla6ka/design.how | https://github.com/arla6ka/design.how | stars 626, MIT |
 | 2026-11-23 | LottieFiles/motion-design-skill | https://github.com/LottieFiles/motion-design-skill | stars 3582, MIT |
 | 2026-11-16 | LeoYeAI/agent-master-skills | https://github.com/LeoYeAI/agent-master-skills | stars 2194, MIT |
