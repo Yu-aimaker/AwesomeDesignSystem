@@ -8,7 +8,7 @@ sources:
   - url: https://docs.github.com/en/rest/releases/releases
     title: "GitHub REST: Releases"
 tags: [weekly, oss, candidates]
-updated: 2026-11-30
+updated: 2026-12-07
 ---
 
 # 週次の OSS 候補
@@ -23,6 +23,9 @@ updated: 2026-11-30
 
 | 見た日 | 名前 | URL | 補足 |
 |---|---|---|---|
+| 2026-12-07 | EricJujianZou/rederive | https://github.com/EricJujianZou/rederive | stars 2313, MIT |
+| 2026-12-07 | mocasus/unprompted | https://github.com/mocasus/unprompted | stars 704, MIT |
+| 2026-12-07 | Tencent/QMUI_iOS | https://github.com/Tencent/QMUI_iOS | stars 7193, MIT |
 | 2026-11-30 | edisonmbli/refactoring-ui-skill | https://github.com/edisonmbli/refactoring-ui-skill | stars 589, MIT |
 | 2026-11-23 | arla6ka/design.how | https://github.com/arla6ka/design.how | stars 626, MIT |
 | 2026-11-23 | LottieFiles/motion-design-skill | https://github.com/LottieFiles/motion-design-skill | stars 3582, MIT |
